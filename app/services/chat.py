@@ -9,7 +9,7 @@ def chat(text):
     sql = generate_sql(text)
     sql = llmResponse(sql)
     print('sql query is :', sql)
-    if (sql == 'chutiya h kya salle'):
+    if (sql == 'INVALID_QUESTION'):
         return {
             "sql": sql,
             "data": 'No data found'

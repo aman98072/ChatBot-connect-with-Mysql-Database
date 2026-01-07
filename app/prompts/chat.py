@@ -56,6 +56,10 @@ SELECT u.id, u.name, au.trade_license_number
 FROM users u
 JOIN agency_users au ON u.id = au.user_id;
 
+User Question: maire ko latest 5 records chiye jo ke active h
+Output: 
+SELECT * from users order by id desc limit 5
+
 User Question:
 {user_query}
 """

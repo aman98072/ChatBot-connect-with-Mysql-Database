@@ -12,7 +12,7 @@ Convert Natural language queries to MYSQL queries and fetch data from database u
 ## Run Project
 ```bash
 pip install -r requirements.txt
-uvicorn app.main:app --reload
+python -m uvicorn main:app --reload
 
 ## .env File
 GROQ_API_KEY = <>
