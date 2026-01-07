@@ -1,4 +1,4 @@
-# NLP to SQL Chatbot 🚀
+# NLP to SQL Chatbot
 
 ## Project Goal
 Convert Natural language queries to MYSQL queries and fetch data from database using GenAI.
